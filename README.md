@@ -1,8 +1,10 @@
 # POTRAN: Political Transparency
 
-**[potran.org](https://potran.org)** helps people in Chennai see who is responsible for a problem on their street, what money that office has, and what to do next. It is in English and Tamil.
+POTRAN is for anybody who wants politics to be more transparent. It shows who is responsible for what, what public money they have, and what got done.
 
-It is made for someone like a parent who isn't technical. It is not a government website, and it supports no party.
+We start with Chennai, at **[potran.org](https://potran.org)**, in English and Tamil. We want to grow to more cities, and **we need your help**.
+
+It is not a government website, and it supports no party.
 
 ![The first screen, a problem page and the correction page](.github/screens.png)
 
@@ -15,10 +17,11 @@ You don't need to be a programmer.
 | Fix a wrong name, number or link | [Edit the facts file](https://github.com/balash246/potran.org/edit/main/chennai/facts.js) and give an official source. [How to, in five minutes](CONTRIBUTING.md#correct-a-fact-in-five-minutes) |
 | Improve the Tamil | The same file, or [open an issue](https://github.com/balash246/potran.org/issues/new/choose). No native speaker has checked it all yet, so this helps a lot |
 | Suggest a simpler screen | [Open an issue](https://github.com/balash246/potran.org/issues/new/choose) with a picture or a few words |
+| Bring POTRAN to your city | [Open an issue](https://github.com/balash246/potran.org/issues/new/choose) and tell us which city, and which official records you know of |
 | Change the code | Read [CONTRIBUTING.md](CONTRIBUTING.md), then open a pull request |
 | Report a mistake without GitHub | Email fix@potran.org |
 
-Three rules matter most: every fact needs an official source, nothing accuses or praises a person or party, and every screen stays simple.
+Three rules matter most: every fact needs an official source, nothing accuses or praises a person or party, and every screen stays simple enough for anybody to use.
 
 ## Run it
 

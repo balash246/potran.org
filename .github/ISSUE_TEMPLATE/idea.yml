@@ -1,5 +1,5 @@
 name: Suggest an improvement
-description: A simpler screen, better words, or something missing
+description: A new city, a simpler screen, better words, or something missing
 body:
   - type: markdown
     attributes:
