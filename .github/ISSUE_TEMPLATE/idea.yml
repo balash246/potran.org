@@ -1,0 +1,13 @@
+name: Suggest an improvement
+description: A simpler screen, better words, or something missing
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Please leave out private details and accusations about a person or party.
+  - type: textarea
+    id: idea
+    attributes: {label: What would make it better, description: A few words are enough. You can drop a picture in here.}
+    validations: {required: true}
+  - type: textarea
+    id: who
+    attributes: {label: Who would it help, and when}

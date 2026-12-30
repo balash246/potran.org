@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POTRAN, Political Transparency</title>
+<script>
+// People start on the picture app. Old shared links still work: #ch-ward-174 opens that ward.
+const ward = location.hash.match(/^#ch-(ward-\d+)$/);
+location.replace('chennai/' + (ward ? '#' + ward[1] : /^#ch-/.test(location.hash) ? '#leaders' : ''));
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=chennai/"></noscript>
+</head>
+<body>
+<p><a href="chennai/">Chennai · சென்னை</a></p>
+</body>
+</html>

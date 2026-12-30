@@ -1,0 +1,39 @@
+/* POTRAN pages outside the picture app: corrections and privacy.
+   They wear the picture app's look (DESIGN_SYSTEM.md). Fonts come from fonts/chennai.css, self-hosted. */
+:root {
+  /* The same colours, type and spacing as the picture app: keep in step with chennai/index.html */
+  color-scheme: light dark;
+  --ink: light-dark(#0b3a45, #ecf7f7);
+  --canvas: light-dark(#fbeaf0, #06262d);
+  --header: light-dark(#0b4a57, #031a1f);
+  --header-ink: #ffffff;
+  --thread: #d9306f;
+  --font: "Hind Madurai", "Mukta Malar", system-ui, sans-serif;
+  --display: "Baloo Thambi 2", "Mukta Malar", sans-serif;
+  --tap: 48px;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 400 1.0625rem/1.5 var(--font);
+  overflow-x: clip;
+  overflow-wrap: anywhere;
+}
+a { color: var(--ink); text-underline-offset: 2px; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+h1 { font: 700 2rem/1.2 var(--display); margin: 12px 0 0; text-wrap: balance; }
+h2 { font: 700 1.625rem/1.2 var(--display); margin: 32px 0 0; }
+li { margin-bottom: 8px; }
+.wrap { max-width: 1120px; margin: 0 auto; }
+.corr { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
+.corr p > a:only-child { display: inline-flex; align-items: center; min-height: var(--tap); }
+
+/* the picture app's header: peacock, with a woven lotus-pink edge */
+.sitehead { position: relative; background: var(--header); color: var(--header-ink); padding: 8px max(5vw, 16px); margin-bottom: 12px; }
+.sitehead::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 12px;
+  background: linear-gradient(var(--thread), var(--thread)) bottom / 100% 4px no-repeat, conic-gradient(from 135deg at top, var(--thread) 90deg, transparent 0) 0 0 / 16px 8px repeat-x var(--header); }
+.brand { font: 700 1.625rem/1 var(--display); margin: 0 0 4px; }
+.brand span { display: block; font: 600 .9375rem/1.2 var(--font); }

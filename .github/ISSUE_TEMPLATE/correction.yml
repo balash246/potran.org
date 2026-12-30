@@ -1,0 +1,19 @@
+name: Correct a fact
+description: Something in POTRAN is wrong or out of date
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Please leave out private phone numbers, home addresses, ID numbers and accusations about a person.
+  - type: textarea
+    id: exact
+    attributes: {label: What is wrong, description: Copy the words from the page and say which page.}
+    validations: {required: true}
+  - type: textarea
+    id: right
+    attributes: {label: What is right}
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes: {label: Where you saw it and when, description: A link to a government page or notice is best.}
+    validations: {required: true}
