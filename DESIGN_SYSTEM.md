@@ -28,7 +28,7 @@ Colours come from Kanchipuram silk: peacock green with a lotus-pink edge. Each h
 
 ## 3. Screens
 
-- One job per screen, everyday words, detail behind a tap. The test: a parent who isn't technical finds it fast and easy.
+- One job per screen, everyday words, detail behind a tap. The test: anybody can use it fast, without help.
 - At most one pink button on a screen.
 
 ## 4. Language

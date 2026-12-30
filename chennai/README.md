@@ -10,7 +10,7 @@ The Leaders tab took over from the old street search on 30 December 2026. It sho
 
 ## Rules for changes
 
-- Test every screen against this: someone who isn't technical can use it quickly. One job per screen, everyday words, detail behind a tap.
+- Test every screen against this: anybody can use it quickly, without help. One job per screen, everyday words, detail behind a tap.
 - Every fact needs a source and a date. Leave out what you can't source.
 - No corruption cases, names of accused people, or case totals. No claims from social media.
 - Official contacts only. Letters must not accuse anyone.
