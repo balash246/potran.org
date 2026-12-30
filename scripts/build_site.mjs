@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeAiFiles } from './ai_site.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const out = path.join(root, '_site');
@@ -19,6 +20,8 @@ for (const f of files) {
   fs.mkdirSync(path.dirname(path.join(out, f)), { recursive: true });
   fs.copyFileSync(path.join(root, f), path.join(out, f));
 }
+writeAiFiles(root, out);
+const published = [...files, 'llms.txt', 'robots.txt', 'sitemap.xml', 'chennai/facts.json', 'chennai/facts.md'];
 
 // Every link from one page to another must work on the public site.
 const broken = [];
@@ -32,4 +35,4 @@ for (const f of files.filter(f => f.endsWith('.html'))) {
   }
 }
 if (broken.length) { console.error(broken.join('\n')); process.exit(1); }
-console.log(`Built _site with ${files.length} files.`);
+console.log(`Built _site with ${published.length} files.`);
