@@ -44,7 +44,7 @@ Then open http://localhost:8000.
 | `DESIGN_SYSTEM.md` | Colours, sizes and rules for screens |
 | `scripts/` | Checks, the site build, and the ward list builder |
 
-A merged change is not live straight away. The maintainer publishes it to potran.org.
+A merged change goes live on potran.org by itself, usually within a minute or two.
 
 ## Licence
 
